@@ -1,10 +1,10 @@
-# CanvDoAI Studio MCP 调用说明（Windows，v1.1.18）
+# CanvDoAI Studio MCP 调用说明（Windows，v1.1.22）
 
 这份说明用于让同一台电脑上的其他 Codex 项目或聊天操作已安装的 CanvDoAI Studio。MCP 是**本机创作画布控制接口**，不是云端 API，也不等于全平台每个页面都已开放 MCP。Codex 与桌面软件须在同一 Windows 用户会话中运行。
 
 ## 1. 先决条件
 
-1. 安装或解压并打开 CanvDoAI Studio v1.1.18，使用期间保持软件运行；便携版须保留整个 `win-unpacked` 文件夹。
+1. 安装或解压并打开 CanvDoAI Studio v1.1.22，使用期间保持软件运行；便携版须保留整个 `win-unpacked` 文件夹。
 2. 软件内按需配置有效的文字、图片、视频 API；仅查看项目、编辑画布、导入本机素材不需要生成 API 额度。
 3. 在 Codex 的用户级 `config.toml` 中只配置一次 MCP。**同一台电脑的其他 Codex 项目会共用此配置，不需要把软件或项目文件复制过去。**
 4. 不要把 API Key、会话令牌或客户素材写进 `config.toml`、聊天提示词、Git 仓库或本说明。
@@ -26,10 +26,20 @@ approval_mode = "approve"
 
 保存配置后重新启动 Codex 或新开聊天，让工具目录重新加载。先调用 `list_projects` 和 `list_canvases` 做只读检查；若这两个都失败，**不要提交生成任务**。
 
-## 2. 30 项工具
+## 查询模型报价
+
+调用 `get_public_prices`，传 `{"model":"wan-3.0"}` 可精确匹配模型。传 `{}` 读取模型 ID 列表和首批价格。可选 `category` 为 `video` 或 `image`，`unit` 为 `second`、`image` 或 `million_tokens`，`limit` 为 1–50。用返回的 `nextOffset` 作为下一页 `offset`，保留相同筛选条件，直到 `nextOffset` 为 null。
+
+返回 `source`、`date`、`version`、`models`、`total`、`prices` 和 `unpriced`。每一条的 `yuan` 为对应单位的人民币价格，按秒档位兼容 `yuanPerSecond`。按百万 Token 计费时，将实际 Token 数除以一百万再乘单价。旧表中的积分和码率字段已移除。
+
+先核对完整 ID、`quality`、`condition` 和 `channels`。有 `inputYuan` 时按参考总秒数加收，`inputRounding` 为 `ceil` 时先向上取整。检查 `note` 和 `warning`，有争议的输入费用及 `unpriced` 内的倍率线路请向服务商核价。查价不更改接口，也不确认当前 Key 拥有该模型。
+
+## 2. 32 项工具
 
 | 类别 | 工具 | 作用 |
 | --- | --- | --- |
+| 短剧 | `get_drama_board` | 按 projectId 读总览，增加 canvasId 读本集剧本、镜头、参考和批注 |
+| 短剧 | `update_drama_board` | 按 projectId、canvasId 和 expectedRevision 一次写入，不触发生成 |
 | 只读 | `list_projects` | 项目、画布数量和最近删除项目 |
 | 只读 | `list_canvases` | 画布与最近任务摘要，可按项目筛选 |
 | 只读 | `get_canvas` | 指定画布的节点、连线、提示词及版本 |
@@ -39,7 +49,7 @@ approval_mode = "approve"
 | 原任务收片 | `resume_provider_task` | 只传原 `taskId`，按已保存远端 ID 查询并归档既有成品；不接受 force，不创建生成任务。新版本等待状态为 `WAITING_PROVIDER`，会自动续查。见[远端等待与自动收片](远端视频等待与自动收片.md)。 |
 | 本机编辑 | `append_canvas_continuation` | 在指定视频节点后增加“实际尾帧提取”与下一镜头节点，并连接下一镜头首帧；只建立流程，不生成 |
 | 本机媒体处理 | `extract_video_last_frame` | 从当前项目已归档的视频提取实际解码尾帧，保存图片及来源校验记录；不上传、不生成 |
-| 只读 | `get_public_prices` | 软件内公开报价；非供应商实时预检 |
+| 只读 | `get_public_prices` | 按模型 ID、类别、计费单位分页查询 HooksAI 公开报价 |
 | 只读 | `get_video_route_limits` | GET 当前模型能力目录，返回客户端实际执行的上限和计数单位；不把目录值冒充供应商内部上限 |
 | 只读 | `prepare_canvas_video_request` | 预检指定视频节点实际待提交的提示词与参数，并核对项目素材映射；不上传参考图、不提交视频任务 |
 | 本机编辑 | `create_project` | 新建隔离的画布项目 |
@@ -63,6 +73,25 @@ approval_mode = "approve"
 
 除 `run_canvas_node` 外，上述 MCP 操作不向生成供应商提交新生成任务。导入、编辑、复制、尾帧提取和连续镜头编排仍会修改本机项目数据；`unlink_provider_form` 会在严格前置条件下修改已授权的远端表单引用，不能当作只读工具。删除项目只做可恢复归档，不删除共享素材或媒体文件。运行中项目拒绝删除。
 
+### 短剧工作台
+
+先查 `get_drama_board`。旧画布首次绑定须填写 episode.episodeId。将示例的项目、画布、集号、修订号替换成目标实值。
+
+```json
+{
+  "projectId": "P",
+  "canvasId": "C",
+  "expectedRevision": 1,
+  "episode": {"episodeId":"E001","event":"雨夜失约","pace":"story"},
+  "shots": [{"shotId":"S01","sceneId":"A01","characterIds":["C01"],"duration":5,"dialogue":"等等。","prompt":"中景缓推。C01 停在雨棚下，回头说“等等。”"}]
+}
+```
+
+- 更新已有镜头须附 nodeId 和原 shotId。order 传全部视频节点 ID，按播放顺序列出。
+- bindings 数组每项含 nodeIds、assetId、sha256，引用同项目、已审、角色匹配的图片或音频。绑定后读回核对。
+- note 含 nodeId、versionId、seconds、text。resolveNoteId 用来处理已有批注，confirmReviewedNodeIds 只列入已经复核的镜头。
+- 冲突时先读回最新修订，重新比较差异。保存后仍需做模型预检和生成确认。详见[短剧工作台](CanvDoAI-Studio-1.1.21-更新说明.md)。
+
 ## 3. 在另一项 Codex 工作中可直接复制的要求
 
 ```text
@@ -73,7 +102,7 @@ approval_mode = "approve"
 
 ## 4. 重要边界
 
-- 目前 MCP 直接覆盖**创作画布、项目素材、视频预检、连续镜头、原任务收片及受限维护的这 30 项操作**。AI 一键成片、视频重制、完整时间线合成、API 设置仍有各自的软件界面或内部 API；不能声称这些工具已控制全平台每个按钮。
+- 目前 MCP 直接覆盖**短剧工作台、创作画布、项目素材、视频预检、连续镜头、原任务收片及受限维护的 32 项操作**。AI 一键成片、视频重制、完整时间线合成、API 设置仍有各自的软件界面或内部 API；不能声称这些工具已控制全平台每个按钮。
 - `append_canvas_continuation` 只建立“源视频 → 尾帧提取 → 下一镜头首帧”的依赖；下一镜头提示词留空，实际运行仍需作者填写并确认费用。`extract_video_last_frame` 只接受当前项目已归档且校验值未变化的视频，不能读取任意远程 URL。
 - `resume_provider_task` 只续查本机已保存且可唯一匹配的远端任务 ID。账户、节点输入或素材指纹变化时会停止，不能用它绕过费用确认创建新任务。
 - `unlink_provider_form`、`get_provider_form_unlink`、`inspect_provider_submission`、`get_provider_submission_inspection` 依赖专用桥接服务协议；表单清理能力默认关闭。工具出现在目录中不等于服务端已部署、已启用或维护已经成功。
@@ -92,7 +121,7 @@ approval_mode = "approve"
 | 工具目录没有 CanvDoAI | 核对 `config.toml` 路径和 `node.exe` / `mcp-stdio.cjs` 是否存在，重启 Codex 或新建聊天 |
 | `connect ENOENT \\.\pipe\canvdoai-mcp-...` | 桌面软件未运行、未启动完成，或 Codex 与软件不是同一 Windows 用户；先打开软件，再调用 `list_projects` |
 | `Transport closed` | MCP 进程已退出；核对程序文件，重启 Codex 的 MCP 连接，再做只读调用 |
-| 旧会话仍只显示 21 或 23 项工具 | 工具目录在会话启动时缓存；升级软件并新开 Codex 聊天后应显示 30 项 |
+| 旧会话缺少工作台工具 | 工具目录在会话启动时缓存；升级软件并新开 Codex 聊天后应显示 32 项 |
 | `HTTP 422` 或生成失败 | 供应商参数/审核可能不通过；查 `get_task_status`，不要盲目强制重试 |
 
 更新或重装软件前先确认没有运行中的生成任务。项目数据位于当前用户的应用数据目录，安装或更新时不要删除该目录。

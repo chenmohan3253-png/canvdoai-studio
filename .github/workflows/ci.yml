@@ -28,7 +28,7 @@ jobs:
       - name: Download pinned FFmpeg build for reference upload tests
         shell: pwsh
         run: |
-          $downloadUrl = "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-8.1.2-essentials_build.zip"
+          $downloadUrl = "https://github.com/GyanD/codexffmpeg/releases/download/8.1.2/ffmpeg-8.1.2-essentials_build.zip"
           $expectedSha256 = "DB580001CAA24AC104C8CB856CD113A87B0A443F7BDF47D8C12B1D740584A2EC"
           $archive = Join-Path $env:RUNNER_TEMP "ffmpeg.zip"
           $expanded = Join-Path $env:RUNNER_TEMP "ffmpeg"

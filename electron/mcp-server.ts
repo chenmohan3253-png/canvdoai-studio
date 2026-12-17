@@ -5,14 +5,43 @@ import {lstat,readFile} from 'node:fs/promises';
 import {extname,isAbsolute} from 'node:path';
 import {newNode,NODE_KINDS,type CanvasNode,type NodeKind} from '../src/desktop/canvas-model';
 import {appendContinuation} from '../src/desktop/shot-continuation';
-import {videoApiPrices} from '../src/desktop/pricing-data';
+import {getPublicPrices,priceQuerySchema} from '../src/desktop/pricing-data';
 import {validateFormUnlink} from '../runtime/provider-form-unlink';
+import {version as studioVersion} from '../package.json';
 
 type Bridge={origin:string;token:string};
 type BridgeSource=Bridge|(()=>Promise<Bridge>);
 type RpcRequest={jsonrpc?:string;id?:string|number|null;method?:string;params?:any};
 
+const dramaId={type:'string',minLength:1,maxLength:160};
+const dramaIds={type:'array',items:dramaId,uniqueItems:true,maxItems:300};
+const dramaText=(maxLength:number)=>({type:'string',maxLength});
+const dramaObject=(properties:Record<string,unknown>,required:string[]=[])=>({type:'object',properties,required,additionalProperties:false});
+const dramaTarget={projectId:dramaId,canvasId:dramaId};
+const dramaHash={type:'string',pattern:'^[a-f0-9]{64}$'};
+const dramaPatchSchema=dramaObject({
+  ...dramaTarget,expectedRevision:{type:'integer',minimum:0,description:'从 get_drama_board 读到的当前画布 revision'},
+  episode:dramaObject({
+    episodeId:{type:'string',minLength:1,maxLength:80},season:dramaText(80),event:dramaText(2000),hook:dramaText(2000),
+    ending:dramaText(2000),emotion:dramaText(2000),payoff:dramaText(2000),foreshadow:dramaText(2000),
+    brief:dramaText(8000),script:dramaText(120000),pace:{type:'string',enum:['story','fast']},sourceSha256:dramaHash
+  }),
+  shots:{type:'array',maxItems:300,items:dramaObject({
+    nodeId:dramaId,shotId:dramaId,sceneId:dramaText(160),characterIds:{...dramaIds,maxItems:80},
+    dialogue:{...dramaText(8000),description:'场记文本，生成所需对白也须写入 prompt'},prompt:dramaText(20000),
+    duration:{type:'number',exclusiveMinimum:0,maximum:3600},model:dramaText(160),resolution:dramaId,aspectRatio:dramaId
+  },['shotId'])},
+  order:{...dramaIds,description:'本集全部视频节点 ID 的播放顺序'},
+  bindings:{type:'array',maxItems:80,items:dramaObject({
+    nodeIds:{...dramaIds,minItems:1},assetId:dramaId,sha256:dramaHash
+  },['nodeIds','assetId','sha256']),description:'已审项目角色图或音频，按 list_assets 的内容哈希锁定到指定角色出场镜头'},
+  note:dramaObject({nodeId:dramaId,versionId:dramaId,seconds:{type:'number',minimum:0,maximum:86400},text:{type:'string',minLength:1,maxLength:500}},['nodeId','versionId','seconds','text']),
+  resolveNoteId:dramaId,confirmReviewedNodeIds:{...dramaIds,description:'仅限已实际核对改动的待复核视频节点'}
+},['projectId','canvasId','expectedRevision']);
+
 const tools=[
+  {name:'get_drama_board',description:'只读当前项目短剧总览和规则。指定 canvasId 返回本集剧本、镜头提示词、对白、参考版本及审片批注。用 revision 防止并发覆盖。',inputSchema:dramaObject(dramaTarget,['projectId'])},
+  {name:'update_drama_board',description:'按版本一次写入本集剧本、镜头、播放顺序、角色参考或审片记录。首次提供 episode.episodeId。已有镜头同时提供 nodeId 和原 shotId，新增仅给未使用的 shotId。保存后用 get_drama_board 读回核对。不调用生成 API。',inputSchema:dramaPatchSchema},
   {name:'append_canvas_continuation',description:'在指定视频节点之后添加实际尾帧提取节点和下一镜头视频节点，并连接到首帧槽。不调用生成 API；下一镜头提示词留空等待作者填写。',inputSchema:{type:'object',properties:{canvasId:{type:'string'},sourceNodeId:{type:'string'}},required:['canvasId','sourceNodeId'],additionalProperties:false}},
   {name:'extract_video_last_frame',description:'从当前项目已归档的视频提取实际最后一帧，保存图片与来源校验记录。不上传、不调用生成 API、不创建下一镜头任务。',inputSchema:{type:'object',properties:{projectId:{type:'string'},assetId:{type:'string'}},required:['projectId','assetId'],additionalProperties:false}},
   {name:'list_projects',description:'列出本机创作画布项目及各项目画布数量；不返回 API 密钥。',inputSchema:{type:'object',properties:{},additionalProperties:false}},
@@ -31,7 +60,7 @@ const tools=[
   {name:'add_canvas_node',description:'给指定画布增加文字、图片、视频、尾帧提取或输出节点，不调用生成 API。',inputSchema:{type:'object',properties:{canvasId:{type:'string'},kind:{type:'string',enum:[...NODE_KINDS]},fields:{type:'object',properties:{label:{type:'string'},prompt:{type:'string'},model:{type:'string'},resolution:{type:'string'},aspectRatio:{type:'string'},duration:{type:'integer'},size:{type:'string'},seed:{type:'integer'},generateAudio:{type:'boolean'},assetContext:{type:'object',properties:{episodeId:{type:'string'},sceneId:{type:'string'},shotId:{type:'string'},characterId:{type:'string'},characterIds:{type:'array',items:{type:'string'}}},additionalProperties:false}},additionalProperties:false}},required:['canvasId','kind'],additionalProperties:false}},
   {name:'connect_canvas_nodes',description:'在同一画布内连接两个节点；保存前校验槽位、素材类型和循环依赖，不调用生成 API。',inputSchema:{type:'object',properties:{canvasId:{type:'string'},sourceNodeId:{type:'string'},targetNodeId:{type:'string'},slot:{type:'string',enum:['prompt','reference','first_frame','last_frame','input']}},required:['canvasId','sourceNodeId','targetNodeId','slot'],additionalProperties:false}},
   {name:'attach_canvas_asset',description:'将当前项目已归档的图片、音频或视频素材挂到画布生成节点；自动增加素材输入节点及连线，不调用生成 API。',inputSchema:{type:'object',properties:{canvasId:{type:'string'},assetId:{type:'string'},targetNodeId:{type:'string'},slot:{type:'string',enum:['reference','first_frame','last_frame']}},required:['canvasId','assetId','targetNodeId','slot'],additionalProperties:false}},
-  {name:'get_public_prices',description:'读取软件内的公开 API 视频价格表。此表不是供应商实时预检，不含未列出的 Wan 等模型。',inputSchema:{type:'object',properties:{},additionalProperties:false}},
+  {name:'get_public_prices',description:'只读查询 HooksAI 公开报价快照。可按完整模型 ID、图片或视频、计费单位筛选。按 nextOffset 翻页，模型权限和实际费用另行核对。',inputSchema:priceQuerySchema},
   {name:'list_canvases',description:'列出本机 CanvDoAI 画布与最近任务摘要；可限定项目，不返回 API 密钥。',inputSchema:{type:'object',properties:{projectId:{type:'string',description:'可选，仅列出此项目的画布'}},additionalProperties:false}},
   {name:'get_canvas',description:'查看指定画布的节点、连线、提示词和选中版本；不返回 API 密钥。',inputSchema:{type:'object',properties:{canvasId:{type:'string'}},required:['canvasId'],additionalProperties:false}},
   {name:'get_task_status',description:'只读读取保存的画布任务状态、创建时间与失败原文；精确迁移证据可更正历史供应商状态。历史错误不代表本轮新提交，请优先查询 newerAttempt。',inputSchema:{type:'object',properties:{canvasId:{type:'string'},taskId:{type:'string'}},additionalProperties:false}},
@@ -97,7 +126,21 @@ export async function runMcpStdio(bridgeSource:BridgeSource,trace:(event:string)
     }
   };
   const callTool=async(name:string,args:any)=>{
-    if(name==='get_public_prices')return content({notice:'软件内公开报价，仅适用于表内 Seedance 档位；实际费用须以所用接口的实时预检和服务商结算为准。',currency:'CNY',prices:videoApiPrices});
+    if(name==='get_drama_board'||name==='update_drama_board'){
+      if(typeof args.projectId!=='string'||!args.projectId.trim())throw Error('请先选择项目 projectId');
+      if(args.canvasId!==undefined&&(typeof args.canvasId!=='string'||!args.canvasId.trim()))throw Error('canvasId 不能为空');
+      if(name==='get_drama_board'){
+        if(Object.keys(args).some(k=>!['projectId','canvasId'].includes(k)))throw Error('只读剧集仅接受 projectId 和可选 canvasId');
+        const query=new URLSearchParams({projectId:args.projectId});
+        if(args.canvasId)query.set('canvasId',args.canvasId);
+        return content(await api('/api/studio/drama?'+query.toString()));
+      }
+      if(!args.canvasId||!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw Error('请先读取目标 canvasId 和 expectedRevision');
+      if(!Object.keys(args).some(k=>!['projectId','canvasId','expectedRevision'].includes(k)))throw Error('请指定要更新的剧集字段');
+      const saved=await api('/api/studio/drama',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(args)});
+      return content({projectId:saved.projectId,canvasId:saved.id,revision:saved.revision,requestSubmitted:false,notice:'请用 get_drama_board 读回节点 ID 和待复核事项'});
+    }
+    if(name==='get_public_prices')return content(getPublicPrices(args));
     if(name==='list_projects'){
       const state=await api('/api/studio/state');
       return content({projects:(state.projects||[]).map((project:any)=>({...project,canvasCount:(state.canvases||[]).filter((canvas:any)=>canvas.projectId===project.id).length})),archivedProjects:state.archivedProjects||[]});
@@ -258,7 +301,7 @@ export async function runMcpStdio(bridgeSource:BridgeSource,trace:(event:string)
       try{
         switch(request.method){
           case 'initialize':
-            result(id,{protocolVersion:request.params?.protocolVersion||'2025-03-26',capabilities:{tools:{listChanged:false}},serverInfo:{name:'canvdoai-studio',version:'1.1.18'}});return;
+            result(id,{protocolVersion:request.params?.protocolVersion||'2025-03-26',capabilities:{tools:{listChanged:false}},serverInfo:{name:'canvdoai-studio',version:studioVersion}});return;
           case 'notifications/initialized':
           case 'notifications/cancelled': return;
           case 'ping': result(id,{});return;

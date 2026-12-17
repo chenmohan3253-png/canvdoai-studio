@@ -9,6 +9,8 @@ import {fetchJijiuContent} from './jijiu-adapter';
 import {multipartFile,prepareReferenceImage,type MultipartFile} from './reference-upload';
 import {fetchResultDownload,ResultDownloadError} from './result-download';
 import {nodeFingerprints,upgradeCanvasFingerprints} from './canvas-fingerprint';
+import {dramaPrompt} from './drama-prompt';
+import {assertReviewed} from '../src/desktop/drama-board';
 import {executionNodeIds,validateGraph,type CanvasDocument,type CanvasNode,type CanvasTask,type StudioAsset,type MediaKind,type AssetOrigin} from '../src/desktop/canvas-model';
 import {videoPromptUsage} from '../src/desktop/video-prompt-tools';
 import {videoInputError} from '../src/desktop/video-inputs';
@@ -150,6 +152,16 @@ export class StudioEngine {
     }
     return {cfg,modelId,model,promptLimits,capability,usage,references,parameters:{duration_seconds:node.data.duration,resolution:node.data.resolution,aspect_ratio:node.data.aspectRatio,generate_audio:node.data.generateAudio!==false,...(Number.isInteger(node.data.seed)?{seed:node.data.seed}:{})}};
   }
+  async draftDrama(doc:CanvasDocument,action:'plan'|'review'){
+    const cfg=this.config;
+    if(!cfg.textModel||!cfg.chatBase||!cfg.chatKey)throw Error('请先在 API 接口设置完成文本模型配置');
+    const prompt=dramaPrompt(doc,action);
+    const result=await this.request(cfg.chatBase,cfg.chatKey,'/chat/completions',{model:cfg.textModel,messages:[{role:'user',content:prompt}],max_tokens:8192});
+    const value=result.choices?.[0]?.message?.content;
+    const text=typeof value==='string'?value:Array.isArray(value)?value.map(v=>v.text||'').join(''):'';
+    if(!text.trim())throw Error('文本服务未返回可用内容');
+    return {action,revision:doc.revision,model:cfg.textModel,text};
+  }
   /** Read-only preflight: reads a local canvas and the current model catalog, never uploads or starts a job. */
   async prepareVideoRequest(canvasId:string,nodeId:string){
     const doc=this.store.get<CanvasDocument>('canvas',canvasId);
@@ -159,6 +171,7 @@ export class StudioEngine {
     const invalid=validateGraph(doc,this.store.assets());if(invalid)throw Error(invalid);
     this.store.assertProjectAssets(doc);
     const resolved=new Map<string,StudioAsset>();
+    this.store.assertDramaReferences(doc,executionNodeIds(doc,nodeId));
     for(const id of executionNodeIds(doc,nodeId)){
       const source=doc.nodes.find(item=>item.id===id)!;
       const upstream=doc.edges.filter(edge=>edge.target===id).map(edge=>{
@@ -321,6 +334,10 @@ export class StudioEngine {
     if(this.store.list<CanvasTask>('canvas-task').some(t=>t.canvasId===canvasId&&(['QUEUED','RUNNING','WAITING_PROVIDER'].includes(t.state)||t.state==='PAUSED'&&t.providerWait)))throw Error('此画布已有任务运行中，请勿重复提交');
     const doc=this.store.get<CanvasDocument>('canvas',canvasId);if(!doc)throw Error('画布不存在');const invalid=validateGraph(doc,this.store.assets());if(invalid)throw Error(invalid);this.store.assertProjectAssets(doc);
     if(nodeId&&!doc.nodes.some(n=>n.id===nodeId))throw Error('节点不存在');
+    if(doc.drama){
+      const order=executionNodeIds(doc,nodeId);
+      assertReviewed(doc,order);this.store.assertDramaReferences(doc,order);
+    }
     const task:CanvasTask={id:requestId,canvasId,nodeId,state:'QUEUED',message:'已持久化，等待执行',completed:0,total:doc.nodes.length,createdAt:now()};
     this.store.put('canvas-task',task.id,task);this.launch(task,nodeId,force);return task;
   }
@@ -329,8 +346,12 @@ export class StudioEngine {
       try{
         let doc=this.store.get<CanvasDocument>('canvas',task.canvasId)!;
         const order=executionNodeIds(doc,nodeId);task.nodeOrder=order;task.state='RUNNING';task.total=order.length;task.completed=0;this.store.put('canvas-task',task.id,task);
+        assertReviewed(doc,order);
+        this.store.assertDramaReferences(doc,order);
         for(const id of order){
           if(this.stopped)throw Error('程序停止，已保存断点');
+          assertReviewed(doc,[id]);
+          if(doc.drama)this.store.assertDramaReferences(doc,[id]);
           const node=doc.nodes.find(n=>n.id===id)!;
           task.message='执行：'+node.data.label;this.store.put('canvas-task',task.id,task);
           const inputs=doc.edges.filter(e=>e.target===id).map(e=>{const source=doc.nodes.find(n=>n.id===e.source)!;const v=source.data.versions.find(v=>v.id===source.data.selectedVersion);const asset=this.store.get<StudioAsset>('asset',v?.assetId||source.data.assetId||'');if(!asset)throw Error('上游素材未生成或尚未选择版本');return {slot:e.targetHandle||'prompt',asset};});

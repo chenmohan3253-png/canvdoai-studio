@@ -6,11 +6,11 @@ CanvDoAI Studio 是一个 Windows 桌面端 AI 视频创作工作室，提供创
 
 ## Windows 桌面集成测试版下载
 
-- [下载 CanvDoAI Studio 1.1.20 安装包](https://github.com/chenmohan3253-png/canvdoai-studio/releases/download/v1.1.20/CanvDoAI-Studio-1.1.20-Setup.exe)
-- [下载 SHA-256 校验文件](https://github.com/chenmohan3253-png/canvdoai-studio/releases/download/v1.1.20/CanvDoAI-Studio-1.1.20-Setup-SHA256.txt)
-- [查看 1.1.20 发布说明](https://github.com/chenmohan3253-png/canvdoai-studio/releases/tag/v1.1.20)
+- [下载 CanvDoAI Studio 1.1.22 安装包](https://github.com/chenmohan3253-png/canvdoai-studio/releases/download/v1.1.22/CanvDoAI-Studio-1.1.22-Setup.exe)
+- [下载 SHA-256 校验文件](https://github.com/chenmohan3253-png/canvdoai-studio/releases/download/v1.1.22/CanvDoAI-Studio-1.1.22-Setup-SHA256.txt)
+- [查看 1.1.22 发布说明](https://github.com/chenmohan3253-png/canvdoai-studio/releases/tag/v1.1.22)
 
-1.1.20 定位为 Windows 10/11 x64 **桌面集成测试版**。发布工作流生成的安装包内置 FFmpeg/FFprobe 和本机 MCP 所需运行时，不需要另外安装 Node.js、Python 或本地大模型。当前安装包尚未进行企业代码签名，Windows SmartScreen 可能显示“未知发布者”；请确认下载来源为本仓库并核对同一 Release 页面提供的 SHA-256。软件安装后可直接打开，但 AI 生成需要在“API 接口设置”中填写有效接口和密钥。全量真实供应商、干净 Windows 安装/升级与跨机器验收尚未完成，不应把测试版理解为所有 API 和全部工作流均已生产验收。
+1.1.22 定位为 Windows 10/11 x64 **桌面集成测试版**。发布工作流生成的安装包内置 FFmpeg/FFprobe 和本机 MCP 所需运行时，不需要另外安装 Node.js、Python 或本地大模型。当前安装包尚未进行企业代码签名，Windows SmartScreen 可能显示“未知发布者”；请确认下载来源为本仓库并核对同一 Release 页面提供的 SHA-256。软件安装后可直接打开，但 AI 生成需要在“API 接口设置”中填写有效接口和密钥。全量真实供应商、干净 Windows 安装/升级与跨机器验收尚未完成，不应把测试版理解为所有 API 和全部工作流均已生产验收。
 
 ## 功能
 
@@ -25,8 +25,9 @@ CanvDoAI Studio 是一个 Windows 桌面端 AI 视频创作工作室，提供创
 - 本地加密 API 配置、项目持久化和迁移包
 - OpenAI-compatible 文本、图像、视觉和语音接口适配
 - Dispatch/Seedance 风格的视频任务接口适配，以及极九 Seedance 2.5 指定模型协议适配
-- Wan 3.0 异步视频任务适配；本机 MCP 提供 30 项创作画布、项目素材、预检、原任务收片及受限维护工具，并只在费用授权后运行节点。MCP 不等于已经控制一键成片、视频重制和全部平台页面
-- 内置客户可查看的“API 报价”模块
+- Wan 3.0 异步视频任务适配；本机 MCP 提供 32 项短剧工作台、创作画布、项目素材、预检、原任务收片及受限维护工具，并只在费用授权后运行节点。MCP 不等于已经控制一键成片、视频重制和全部平台页面
+- 短剧工作台支持分集、审稿与拆镜、角色素材绑定、镜头排序和连播批注
+- “API 报价”支持按模型、分类和计费单位筛选，试算不会提交生成任务
 - 内置“购买 API / 联系我们”页面、官方微信二维码和接口设置购买入口
 
 ## 下载后如何使用
@@ -35,28 +36,25 @@ CanvDoAI Studio 是一个 Windows 桌面端 AI 视频创作工作室，提供创
 2. 打开左侧“API 接口设置”，依次配置剧本/文本、图片/分镜、视频生成；需要原片分析时再配置视觉模型，需要台词核验时配置语音转写。
 3. 每项配置先“保存”，再点击对应的测试按钮读取模型。测试成功只代表接口目录可访问，第一次生成建议用 1～2 个镜头、低分辨率进行小额验收。
 4. 左侧“项目”统一查看一键成片、创作画布与视频重制项目，并可进入对应作品；三类数据保留原有独立存档，不会因名称相同而混合。“AI 一键成片”用于从剧本推进到分镜和成片；“创作画布”请先新建或选择项目，再在该项目里创建节点式工作流；“视频重制”用于导入原片、拆镜、分析和逐镜头重做。
-5. 左侧“API 报价”可以查看当前视频模型参考价；“购买 API / 联系我们”可以放大或保存官方微信二维码。
+5. 左侧“API 报价”可查询 HooksAI 视频与图片模型公开价并试算；“购买 API / 联系我们”可以放大或保存官方微信二维码。
 6. 如需用 Codex 控制画布，按[本机 MCP 连接说明](docs/Codex-MCP-连接.md)配置；没有 Codex 环境也可直接在软件界面操作。
 
 更完整的操作、断点恢复和错误处理见[完整中文使用手册](docs/完整使用手册.md)。
 
-## 视频模型 API 对外报价
+## 模型 API 参考报价
 
-视频生成按照实际成片秒数计费，100 元对应 10000 积分。下表不含视频输入费用；模型、清晰度、声音能力与最终结算以当前接口返回及客服确认为准。
+本版内置 [HooksAI 模型广场](https://hooksai.top/pricing) 2026-12-17 默认分组的人民币报价，覆盖 28 个视频模型、32 个图片模型，共 550 档。打开「API 报价」，搜索完整模型 ID，按秒、张或 Token 数输入用量，即可对比不同规格和计费条件下的费用。
 
-| 视频模型 | 分辨率/质量 | 码率 | 对外价格（元/秒） | 对外积分（积分/秒） |
-| --- | --- | --- | ---: | ---: |
-| Seedance 2.0 | 480p 标清 | High | 0.352 | 35.2 |
-| Seedance 2.0 | 720p 高清 | High | 0.539 | 53.9 |
-| Seedance 2.0 | 1080p 全高清 | High | 1.298 | 129.8 |
-| Seedance 2.0 | 4K 超高清 | High | 2.662 | 266.2 |
-| Seedance 2.0 Fast | 480p 标清 | High | 0.198 | 19.8 |
-| Seedance 2.0 Fast | 720p 高清 | High | 0.418 | 41.8 |
-| Seedance 2.0 Mini | 480p 标清 | — | 0.132 | 13.2 |
-| Seedance 2.0 Mini | 720p 高清 | — | 0.297 | 29.7 |
-| Seedance 2.5 | 480p 标清 | High | 0.352 | 35.2 |
-| Seedance 2.5 | 720p 高清 | High | 0.792 | 79.2 |
-| Seedance 2.5 | 1080p 全高清 | High | 1.969 | 196.9 |
+| 模型 ID | 规格及条件 | 参考单价 |
+| --- | --- | --- |
+| `wan-3.0` | 720p | ¥0.20/秒 |
+| `doubao-seedance-2-5` | 720p | ¥0.604/秒，参考视频另计 ¥0.16/秒 |
+| `seedance-2.5-g-token` | 720p，有参考视频 | ¥24.36/百万 Token |
+| `ideogram-4.0` | 默认 1:1 | ¥0.14/张 |
+
+例如 `doubao-seedance-2-5` 的 720p 视频生成 10 秒，参考视频 3 秒，预估费用为 10 × 0.604 + 3 × 0.16 = **¥6.52**。模型名称相近时请核对完整 ID。4 条只给倍率的线路未列固定单价。`wan-3.0-k` 的 480p 参考输入费在公式和说明中存在差异，带参考视频请先核价。
+
+此表随版本更新。查询和试算不切换接口，不校验密钥权限。实际可用性、优惠和扣款以所选服务商为准。
 
 [下载 Excel 版对外报价表](docs/CanvDoAI-API对外客户报价表.xlsx)
 
@@ -95,9 +93,11 @@ npm start
 - [1.1.16 更新说明](docs/CanvDoAI-Studio-1.1.16-更新说明.md)：修复云端 FFmpeg 下载地址并重新发布安装包
 - [1.1.17 更新说明](docs/CanvDoAI-Studio-1.1.17-更新说明.md)：视频请求只读预检、路由能力上限与提示词规则调整
 - [1.1.19 更新说明](docs/CanvDoAI-Studio-1.1.19-更新说明.md)：按接口和模型配置提示词上限、完整保留视频提示词、明确拒绝状态及素材格式修复
+- [1.1.22 更新说明](docs/CanvDoAI-Studio-1.1.22-更新说明.md)　HooksAI 模型报价、用量试算、MCP 分页查价及短剧工作台
+- [1.1.21 更新说明](docs/CanvDoAI-Studio-1.1.21-更新说明.md)　短剧工作台、分集镜头表、角色素材绑定、连播批注及 MCP 剧集读写
 - [1.1.20 更新说明](docs/CanvDoAI-Studio-1.1.20-更新说明.md)：区分只读预检与实际提交、历史错误与新任务
 - [MCP 视频生成与状态判断](docs/MCP-视频生成与状态判断.md)：项目接续、素材上传时机、真实回执与防重复生成
-- [MCP 调用说明](docs/CanvDoAI-MCP-调用说明.md)：在其他 Codex 项目中连接本机软件、30 项工具的用途和安全边界
+- [MCP 调用说明](docs/CanvDoAI-MCP-调用说明.md)：在其他 Codex 项目中连接本机软件、32 项工具的用途和安全边界
 - [分层素材库与 MCP 归档](docs/素材库分层与MCP归档.md)：总库、项目库、镜头标签及跨项目显式引用
 - [跨任务 MCP 使用说明](docs/CanvDoAI-跨任务使用说明-1.1.14.md)：可复制到另一项 Codex 任务的安全操作指令
 - [内置工作流模板](docs/内置工作流模板-1.1.0.md)：各模板的节点、连线与适用场景
@@ -107,7 +107,7 @@ npm start
 
 ## 视频重制需要下载什么插件
 
-- **直接安装 1.1.20 桌面集成测试版的用户：不需要另外下载媒体插件。** 发布安装包应已经内置 FFmpeg/FFprobe，负责媒体探测、拆镜、抽帧、转码、音轨处理、字幕和合成。
+- **直接安装 1.1.22 桌面集成测试版的用户：不需要另外下载媒体插件。** 发布安装包应已经内置 FFmpeg/FFprobe，负责媒体探测、拆镜、抽帧、转码、音轨处理、字幕和合成。
 - **从 GitHub 源码构建的开发者：需要自行准备 FFmpeg/FFprobe。** 从 [FFmpeg 官方下载页](https://ffmpeg.org/download.html)选择符合自身分发许可要求的 Windows 构建，把 `ffmpeg.exe`、`ffprobe.exe` 及许可证材料放入 `vendor/ffmpeg/`。
 - **视觉分析不是本地插件。** 原片人物、场景、动作和构图分析需要在软件“API 接口设置”中配置支持图片输入的 OpenAI-compatible 视觉接口。
 - **PySceneDetect 是可选服务器增强项，不是当前客户端必装项。** 若工作室要在分析服务器提高复杂转场检测效果，可评估 [PySceneDetect](https://github.com/Breakthrough/PySceneDetect)；接入前仍需要实现服务器适配器，不能仅安装后就认为客户端已经调用。

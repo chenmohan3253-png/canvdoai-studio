@@ -5,6 +5,7 @@ import {pipeline} from 'node:stream/promises';
 import {randomUUID} from 'node:crypto';
 import type {DurableStore} from '../electron/store';
 import {StudioEngine} from './studio-engine';
+import {patchDrama,boardView} from '../src/desktop/drama-board';
 import {projectTaskStatuses,type ProviderTaskStatusRecord} from './task-status-projection';
 import {syncModuleAssets,applyCanvasAsset} from './studio-bridge';
 import {exportCanvas,importCanvas} from './studio-package';
@@ -20,6 +21,11 @@ export function registerStudioRoutes(routes:Server,engine:StudioEngine,legacy:Du
         if(req.headers.range&&!range){res.writeHead(416);res.end();return;}
         if(range){if(!range[1])start=Math.max(0,info.size-Number(range[2]));else{start=Number(range[1]);if(range[2])end=Math.min(end,Number(range[2]));}if(start>end||!Number.isSafeInteger(start)||start<0){res.writeHead(416,{'content-range':`bytes */${info.size}`});res.end();return;}}
         res.writeHead(range?206:200,{'content-type':name.endsWith('.mp4')?'video/mp4':name.endsWith('.m4a')?'audio/mp4':name.endsWith('.mp3')?'audio/mpeg':name.endsWith('.wav')?'audio/wav':name.endsWith('.jpg')?'image/jpeg':name.endsWith('.webp')?'image/webp':'image/png','accept-ranges':'bytes','content-length':String(end-start+1),...(range?{'content-range':`bytes ${start}-${end}/${info.size}`}:{})});await pipeline(createReadStream(file,{start,end}),res);return;
+      }
+      if(req.method==='GET'&&path==='/api/studio/drama'){
+        const projectId=url.searchParams.get('projectId')||'';
+        if(!engine.store.projects().some(p=>p.id===projectId))throw Error('项目不存在');
+        json(boardView(projectId,engine.store.list<CanvasDocument>('canvas'),engine.store.assets(),url.searchParams.get('canvasId')??undefined));return;
       }
       if(req.method==='GET'&&path==='/api/studio/state'){
         const projectId=url.searchParams.get('projectId'),canvases=engine.store.list<CanvasDocument>('canvas').filter(c=>!projectId||c.projectId===projectId);
@@ -63,6 +69,21 @@ export function registerStudioRoutes(routes:Server,engine:StudioEngine,legacy:Du
         json(await engine.addAsset({name,kind,bytes,origin:{module:'import',projectId}}),201);return;
       }
       const input=bytes.length?JSON.parse(bytes.toString()):{};
+      if(path==='/api/studio/drama/draft'){
+        if(input.confirmCost!==true)throw Error('请先确认本次文本模型调用');
+        const doc=engine.store.get<CanvasDocument>('canvas',input.canvasId);
+        if(!doc?.drama||doc.projectId!==input.projectId||doc.revision!==input.expectedRevision)throw Error('剧集未绑定或版本已变更，请刷新工作台');
+        if(!['plan','review'].includes(input.action))throw Error('请选择拆镜或审稿');
+        json(await engine.draftDrama(doc,input.action));return;
+      }
+      if(path==='/api/studio/drama'){
+        const doc=engine.store.get<CanvasDocument>('canvas',input.canvasId);
+        if(!doc||doc.projectId!==input.projectId)throw Error('画布不属于当前项目');
+        if(engine.store.list<CanvasTask>('canvas-task').some(t=>t.canvasId===doc.id&&(['QUEUED','RUNNING','WAITING_PROVIDER'].includes(t.state)||t.state==='PAUSED'&&t.providerWait)))throw Error('画布已有运行任务或待续查的远端任务，请先收片');
+        const next=patchDrama(doc,input,engine.store.assets());
+        const invalid=validateGraph(next,engine.store.assets());if(invalid)throw Error(invalid);
+        json(engine.store.saveCanvas(next,input.expectedRevision,true));return;
+      }
       if(path==='/api/studio/provider/receipt-inspection'){
         json(await engine.inspectProviderSubmission(input));return;
       }
@@ -101,14 +122,15 @@ export function registerStudioRoutes(routes:Server,engine:StudioEngine,legacy:Du
         if(!WORKFLOW_TEMPLATES.some(template=>template.id===input.templateId))throw Error('未知画布工作流模板');
         const name=String(input.name||'').trim();if(!name||name.length>80)throw Error('画布名称须为 1–80 个字符');
         const doc=createWorkflowDocument({id:randomUUID(),name,projectId:input.projectId,templateId:input.templateId as WorkflowTemplateId,preferredVideoModel:input.preferredVideoModel});
-        json(engine.store.saveCanvas(doc,0),201);return;
+        const draft=input.episode?patchDrama(doc,{projectId:doc.projectId,canvasId:doc.id,expectedRevision:doc.revision,episode:input.episode}):doc;
+        json(engine.store.saveCanvas(draft,0),201);return;
       }
       if(path==='/api/studio/canvas/clone'){
         json(engine.store.cloneCanvas(input.sourceCanvasId,input.targetProjectId,input.name),201);return;
       }
       if(path==='/api/studio/canvas'){
         if(typeof input.projectId!=='string'||!engine.store.projects().some(project=>project.id===input.projectId))throw Error('项目不存在，请先新建或选择项目');
-        if(engine.store.list<CanvasTask>('canvas-task').some(t=>t.canvasId===input.id&&['QUEUED','RUNNING','WAITING_PROVIDER'].includes(t.state)))throw Error('运行期间画布已锁定，请等待当前任务完成');
+        if(engine.store.list<CanvasTask>('canvas-task').some(t=>t.canvasId===input.id&&(['QUEUED','RUNNING','WAITING_PROVIDER'].includes(t.state)||t.state==='PAUSED'&&t.providerWait)))throw Error('运行期间画布已锁定，请等待当前任务完成');
         const error=validateGraph(input,engine.store.assets());if(error)throw Error(error);json(engine.store.saveCanvas(input,Number(input.revision)));return;
       }
       if(path==='/api/studio/run'){if(input.confirmCost!==true)throw Error('请确认本次生成可能消耗API额度');json(engine.run(input.canvasId,input.nodeId,input.force===true,input.requestId||randomUUID()));return;}

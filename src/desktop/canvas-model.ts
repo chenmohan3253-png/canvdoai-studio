@@ -24,7 +24,7 @@ export interface CanvasNode {
   data:{label:string;kind:NodeKind;prompt:string;assetId?:string;model?:string;size?:string;duration:number;resolution:string;aspectRatio:string;seed?:number;generateAudio?:boolean;selectedVersion?:string;versions:CanvasVersion[];origin?:AssetOrigin;assetContext?:AssetContext};
 }
 export interface CanvasEdge {id:string;source:string;target:string;sourceHandle?:string|null;targetHandle?:string|null;selected?:boolean;}
-export interface CanvasDocument {id:string;name:string;projectId:string;revision:number;nodes:CanvasNode[];edges:CanvasEdge[];viewport?:{x:number;y:number;zoom:number};updatedAt:string;}
+export interface CanvasDocument {id:string;name:string;projectId:string;revision:number;nodes:CanvasNode[];edges:CanvasEdge[];viewport?:{x:number;y:number;zoom:number};updatedAt:string;drama?:import('./drama-board').DramaBoard;}
 export interface StudioProject {id:string;name:string;createdAt:string;updatedAt:string;legacy?:boolean;}
 export interface CanvasTaskStatusContext {
   source:'saved_task_record';observedAt:string;querySubmittedGeneration:false;

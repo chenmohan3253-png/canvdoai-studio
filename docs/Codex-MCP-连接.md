@@ -37,7 +37,7 @@ Codex 配置字段可核对[官方配置参考](https://developers.openai.com/co
 | `update_canvas_node` | 写入剧本、提示词、模型、时长、画幅和分辨率等允许字段 |
 | `add_canvas_node`、`connect_canvas_nodes` | 把专业短剧的六节点起始模板扩展成逐镜头画布 |
 | `list_assets`、`import_local_asset`、`attach_canvas_asset` | 查看本项目素材，归档用户明确指定的本机文件，并挂载到画布的参考/首帧/尾帧槽 |
-| `get_public_prices` | 读取软件内公开的 Seedance 报价；并非实时预检，未列出的模型不报估价 |
+| `get_public_prices` | 分页查询 HooksAI 公开报价，传 `{"model":"wan-3.0"}` 可按模型 ID 查价，详见 [MCP 调用说明](CanvDoAI-MCP-调用说明.md) |
 | `get_task_status` | 按画布或任务 ID 查看状态和失败原因 |
 | `run_canvas_node` | 运行节点及必要上游；不填节点 ID 时运行整张画布 |
 

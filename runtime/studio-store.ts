@@ -2,6 +2,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
+import {reconcileDrama} from '../src/desktop/drama-board';
 import {validateGraph,type AssetCatalog,type CanvasDocument,type CanvasTask,type StudioAsset,type StudioProject} from '../src/desktop/canvas-model';
 export class StudioStore {
   db:DatabaseSync;
@@ -88,15 +89,42 @@ export class StudioStore {
       });
       const edges=source.edges.map(edge=>({...structuredClone(edge),id:randomUUID(),source:nodeIds.get(edge.source)!,target:nodeIds.get(edge.target)!,selected:false}));
       const canvas:CanvasDocument={...structuredClone(source),id:randomUUID(),name:clean,projectId:targetProjectId,revision:1,updatedAt:now,nodes,edges};
+      if(canvas.drama){
+        const b=canvas.drama;
+        this.assertEpisodeFree(canvas);
+        b.order=b.order.map(id=>nodeIds.get(id)!);
+        for(const item of [...b.dialogues,...b.pending])item.nodeId=nodeIds.get(item.nodeId)!;
+        for(const note of b.notes){
+          const index=source.nodes.findIndex(node=>node.id===note.nodeId);
+          const version=source.nodes[index].data.versions.findIndex(v=>v.id===note.versionId);
+          note.nodeId=nodes[index].id;note.versionId=nodes[index].data.versions[version].id;note.id=randomUUID();
+        }
+        reconcileDrama(canvas);
+      }
       this.assertProjectAssets(canvas);this.put('canvas',canvas.id,canvas);return canvas;
     });
+  }
+  assertDramaReferences(doc:CanvasDocument,order:string[]){
+    if(!doc.drama)return;
+    const nodes=new Map(doc.nodes.map(n=>[n.id,n]));
+    const wanted=new Set(order);
+    for(const edge of doc.edges){
+      if(!wanted.has(edge.target)||!['reference','first_frame','last_frame'].includes(edge.targetHandle||''))continue;
+      const source=nodes.get(edge.source)?.data;
+      const assetId=source?.versions.find(v=>v.id===source.selectedVersion)?.assetId||source?.assetId;
+      if(!assetId)continue;
+      const asset=this.get<StudioAsset>('asset',assetId);
+      const c=asset?.catalog;
+      if(c?.reviewStatus==='rejected'||(c?.characterId||c?.characterIds?.length)&&c.reviewStatus!=='approved')
+        throw Error('请先在素材中心复核 “'+asset?.name+'” 的角色与审核状态');
+    }
   }
   assertProjectAssets(doc:CanvasDocument){
     for(const assetId of doc.nodes.flatMap(node=>[node.data.assetId,...node.data.versions.map(version=>version.assetId)]).filter(Boolean) as string[]){
       if(this.get<StudioAsset>('asset',assetId)?.libraryScope==='shared')throw Error('总库原件不能直接挂画布；请先引用到当前项目');
     }
     const project=this.get<StudioProject>('project',doc.projectId);
-    if(!project||project.legacy)return;
+    if((!project||project.legacy)&&!doc.drama)return;
     for(const assetId of doc.nodes.flatMap(node=>[node.data.assetId,...node.data.versions.map(version=>version.assetId)]).filter(Boolean) as string[]){
       const asset=this.get<StudioAsset>('asset',assetId);
       if(!asset||asset.libraryScope==='shared'||asset.origin?.projectId!==doc.projectId)throw Error('画布引用了其他项目、总库原件或不存在的素材；请先引用到当前项目');
@@ -112,8 +140,8 @@ export class StudioStore {
         const expected=asset.catalog?.[field];
         if(expected&&target.data.assetContext?.[field]!==expected)throw Error(`素材“${asset.name}”限定 ${field}=${expected}，与目标镜头不匹配；请先设置节点归属`);
       }
-      const character=asset.catalog?.characterId;
-      if(character&&![target.data.assetContext?.characterId,...(target.data.assetContext?.characterIds||[])].includes(character))throw Error(`素材“${asset.name}”限定角色 ${character}，与目标镜头角色不匹配`);
+      const characters=[asset.catalog?.characterId,...(asset.catalog?.characterIds||[])];
+      for(const character of characters)if(character&&![target.data.assetContext?.characterId,...(target.data.assetContext?.characterIds||[])].includes(character))throw Error(`素材“${asset.name}”限定角色 ${character}，与目标镜头角色不匹配`);
     }
   }
   updateAssetCatalog(assetId:string,projectId:string,patch:Partial<AssetCatalog>):StudioAsset{return this.transaction(()=>{
@@ -150,11 +178,18 @@ export class StudioStore {
     const asset:StudioAsset={...shared,id:randomUUID(),createdAt:new Date().toISOString(),libraryScope:'project',origin:{module:'import',projectId:targetProjectId},catalog:{...shared.catalog,sourceAssetId:sharedId,sourceSha256:shared.sha256}};
     this.put('asset',asset.id,asset);this.event('shared-asset-referenced',{sharedId,assetId:asset.id,targetProjectId});return asset;
   });}
-  saveCanvas(doc:CanvasDocument,expectedRevision:number){return this.transaction(()=>{
+  private assertEpisodeFree(doc:CanvasDocument){
+    const episode=doc.drama?.episode.episodeId;
+    if(episode&&this.list<CanvasDocument>('canvas').some(c=>c.id!==doc.id&&c.projectId===doc.projectId&&c.drama?.episode.episodeId===episode))
+      throw Error('本项目已绑定 '+episode+'，请打开已有剧集或使用其他集号');
+  }
+  saveCanvas(doc:CanvasDocument,expectedRevision:number,viaBoard=false){return this.transaction(()=>{
     const old=this.get<CanvasDocument>('canvas',doc.id);
     if((old?.revision??0)!==expectedRevision)throw Error('画布已在另一窗口更新，请刷新后再修改');
     if(old&&old.projectId!==doc.projectId)throw Error('画布所属项目不可修改；请在目标项目新建画布');
     if(typeof doc.projectId!=='string'||!doc.projectId.trim())throw Error('请先选择项目');
+    reconcileDrama(doc,old,viaBoard);
+    if(doc.drama&&!old?.drama)this.assertEpisodeFree(doc);
     // Imported and pre-project canvases remain accessible after upgrades.
     if(!this.projects().some(project=>project.id===doc.projectId)){
       const now=new Date().toISOString();this.put('project',doc.projectId,{id:doc.projectId,name:doc.projectId,createdAt:now,updatedAt:now,legacy:true});

@@ -1,0 +1,31 @@
+.ds-list .ds-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-bottom:18px}
+.ds-list .ds-item{border-top:1px solid var(--dw-line);padding:19px 0}
+.ds-list .ds-item:last-child{padding-bottom:0}
+.ds-list .ds-grid{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:16px;align-items:start}
+.ds-list .ds-index{display:grid;justify-items:center;gap:5px}
+.ds-list .ds-index strong{font:600 18px/1.55 'Segoe UI',sans-serif;color:var(--dw-accent)}
+.ds-list .ds-index button{display:grid;place-items:center;width:28px;height:27px;border:1px solid var(--dw-line);background:#1c2434;color:#c7d1ef;border-radius:7px;cursor:pointer}
+.ds-list .ds-shot strong{font-size:16px;color:#ececff}
+.ds-list .ds-shot>.dw-row{margin-bottom:5px}
+.ds-list .ds-shot .dw-row span{color:var(--dw-indigo);font-size:13px}
+.ds-list .ds-shot p{white-space:pre-wrap;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:8px 0}
+.ds-list .ds-shot .ds-dialogue{color:#e6ebff;border-left:2px solid var(--dw-indigo);padding-left:10px}
+.ds-list .ds-links{display:flex;gap:6px;flex-wrap:wrap}
+.ds-list .ds-links span{border-radius:6px;background:#1e3240;color:#9cebdd;padding:4px 8px;font-size:12px}
+.ds-list .ds-actions{max-width:194px;justify-content:flex-end;gap:6px}
+.ds-list .ds-actions button{font-size:13px;padding:6px 10px;min-height:32px;gap:6px}
+.ds-list .ds-check{color:#f6cd96;font-size:13px;margin-top:8px}
+.ds-list .ds-check strong{color:inherit;font-size:inherit}
+.ds-list .ds-editor{border:1px solid #464271;border-radius:12px;background:#181d31;padding:18px;margin:12px 0}
+.ds-list .ds-meta,.ds-list .ds-settings{display:grid;grid-template-columns:1fr 1fr 2fr;gap:12px}
+.ds-list .ds-settings{grid-template-columns:2fr 1fr 1fr 1fr}
+.ds-list .ds-editor input:read-only{color:#a6b4c9}
+@media(max-width:1120px){
+ .ds-list .ds-grid{grid-template-columns:34px minmax(0,1fr);gap:12px}
+ .ds-list .ds-actions{grid-column:2;max-width:none;justify-content:flex-start}
+ .ds-list .ds-settings,.ds-list .ds-meta{grid-template-columns:1fr 1fr}
+ .ds-list .ds-meta label:last-child{grid-column:1/-1}
+}
+@media(max-width:720px){
+ .ds-list .ds-settings,.ds-list .ds-meta{grid-template-columns:1fr}
+}

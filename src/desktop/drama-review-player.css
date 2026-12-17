@@ -1,0 +1,82 @@
+.drama-review {
+  container-type: inline-size;
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  color: #dce4f6;
+  font-size: 13px;
+}
+.drama-review-controls, .drama-review-caption, .drama-review-note > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.drama-review .drama-review-controls select, .drama-review .drama-review-note textarea {
+  min-width: 0;
+  box-sizing: border-box;
+  background: #0e1523;
+  border: 1px solid #35425b;
+  border-radius: 8px;
+  padding: 8px;
+  color: inherit;
+  font: inherit;
+}
+.drama-review .drama-review-controls select { flex: 1; text-overflow: ellipsis; }
+.drama-review .drama-review-controls button, .drama-review .drama-review-caption button, .drama-review .drama-review-note button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid #384967;
+  background: #1b2840;
+  color: #e4ecff;
+  font: inherit;
+  cursor: pointer;
+}
+.drama-review .drama-review-note .primary { background: #634ec1; border-color: #8a77e9; }
+.drama-review button:enabled:hover { border-color: #ad9bf8; }
+.drama-review :disabled { opacity: .48; cursor: not-allowed; }
+.drama-review :focus-visible { outline: 2px solid #afa4ff; outline-offset: 2px; }
+.drama-review-screen {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 140px;
+  background: #060911;
+  border-radius: 10px;
+  color: #c2cce2;
+  overflow: hidden;
+}
+.drama-review .drama-review-screen video {
+  width: 100%;
+  height: clamp(150px, 56cqw, 52vh);
+  object-fit: contain;
+}
+.drama-review-pending {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 8px;
+  background: #311f09eb;
+  color: #ffda91;
+  border-radius: 6px;
+  pointer-events: none;
+}
+.drama-review-caption { justify-content: space-between; flex-wrap: wrap; }
+.drama-review-caption span, .drama-review-note label, .drama-review-empty {
+  color: #b7c5dd;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.drama-review .drama-review-note label { display: grid; margin: 0; gap: 6px; }
+.drama-review-note textarea { width: 100%; resize: vertical; }
+.drama-review-note > div { justify-content: flex-end; margin-top: 8px; }
+.drama-review [role=alert] { color: #ffa8ac; overflow-wrap: anywhere; }
+@container (max-width: 400px) {
+  .drama-review-controls { flex-wrap: wrap; }
+  .drama-review .drama-review-controls select { order: -1; flex-basis: 100%; width: 100%; }
+  .drama-review-controls button:first-child { margin-right: auto; }
+}

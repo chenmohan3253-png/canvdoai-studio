@@ -1,0 +1,6130 @@
+{
+  "date": "2026-12-17",
+  "source": "https://hooksai.top/pricing",
+  "version": "a42d372ccf0b5dd13ecf71203521f9d2",
+  "usdToCny": 7.3,
+  "prices": [
+    {
+      "model": "doubao-seedance-2-0-260128",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.184,
+      "channels": [
+        "account-pool",
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-0-260128",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.396,
+      "channels": [
+        "account-pool",
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-0-260128",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.988,
+      "channels": [
+        "account-pool",
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-0-260128",
+      "category": "video",
+      "unit": "second",
+      "quality": "4K",
+      "condition": "",
+      "yuan": 2.02,
+      "channels": [
+        "account-pool",
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-0-fast-260128",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.158125,
+      "inputYuan": 0,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-0-fast-260128",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.345,
+      "inputYuan": 0,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.100625,
+      "inputYuan": 0,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.215625,
+      "inputYuan": 0,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.268,
+      "inputYuan": 0.1,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.604,
+      "inputYuan": 0.16,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 1.496,
+      "inputYuan": 0.36,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5",
+      "category": "video",
+      "unit": "second",
+      "quality": "4K",
+      "condition": "",
+      "yuan": 2.5,
+      "inputYuan": 1.2,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-260628",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.268,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-260628",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.604,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-260628",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 1.496,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-260628",
+      "category": "video",
+      "unit": "second",
+      "quality": "4K",
+      "condition": "",
+      "yuan": 2.2,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-flash-261115",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "无参考视频",
+      "yuan": 0.21,
+      "note": "按有无参考视频分档，不另计参考视频时长。",
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-flash-261115",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "有参考视频",
+      "yuan": 0.3,
+      "note": "按有无参考视频分档，不另计参考视频时长。",
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-flash-261115",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "无参考视频",
+      "yuan": 0.43,
+      "note": "按有无参考视频分档，不另计参考视频时长。",
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-flash-261115",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "有参考视频",
+      "yuan": 0.6,
+      "note": "按有无参考视频分档，不另计参考视频时长。",
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-m",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.23,
+      "note": "不支持视频参考。",
+      "channels": [
+        "ai-dispatch-zz1"
+      ]
+    },
+    {
+      "model": "doubao-seedance-2-5-m",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.47,
+      "note": "不支持视频参考。",
+      "channels": [
+        "ai-dispatch-zz1"
+      ]
+    },
+    {
+      "model": "happywan",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.1,
+      "inputYuan": 0.1,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.2,
+      "inputYuan": 0.2,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.4,
+      "inputYuan": 0.4,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan-k",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.125,
+      "inputYuan": 0,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan-k",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.245,
+      "inputYuan": 0,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan-k",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.415,
+      "inputYuan": 0,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan-prime",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.16,
+      "inputYuan": 0.16,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan-prime",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.32,
+      "inputYuan": 0.32,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "happywan-prime",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.63,
+      "inputYuan": 0.63,
+      "channels": [
+        "happywan"
+      ]
+    },
+    {
+      "model": "kling-3.0-pro",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "无声",
+      "yuan": 0.2,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-3.0-pro",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "有声",
+      "yuan": 0.3,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-3.0-standard",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "无声",
+      "yuan": 0.15,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-3.0-standard",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "有声",
+      "yuan": 0.225,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-4.0",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.25,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-4.0",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.375,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-4.0-flash",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.15,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-4.5",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-4.5",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 1,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-o3-pro",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "无声",
+      "yuan": 0.2,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "kling-o3-pro",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "有声",
+      "yuan": 0.25,
+      "channels": [
+        "ai-dispatch"
+      ]
+    },
+    {
+      "model": "magi-2",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.21,
+      "channels": [
+        "magi"
+      ]
+    },
+    {
+      "model": "seedance-2.0-fast-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.2043954,
+      "inputYuan": 0.1215324,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.0-fast-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.43956,
+      "inputYuan": 0.26136,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.2541132,
+      "inputYuan": 0.1546776,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.54648,
+      "inputYuan": 0.33264,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 1.36323,
+      "inputYuan": 0.82863,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "4K",
+      "condition": "",
+      "yuan": 2.77992,
+      "inputYuan": 1.71072,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "480p",
+      "condition": "无参考视频",
+      "yuan": 26.68,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "480p",
+      "condition": "有参考视频",
+      "yuan": 16.24,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "720p",
+      "condition": "无参考视频",
+      "yuan": 26.68,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "720p",
+      "condition": "有参考视频",
+      "yuan": 16.24,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "1080p",
+      "condition": "无参考视频",
+      "yuan": 29.58,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "1080p",
+      "condition": "有参考视频",
+      "yuan": 17.98,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "4K",
+      "condition": "无参考视频",
+      "yuan": 15.08,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "4K",
+      "condition": "有参考视频",
+      "yuan": 9.28,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.0-mini-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.1270566,
+      "inputYuan": 0.0773388,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.0-mini-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.27324,
+      "inputYuan": 0.16632,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.5-flash-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.24306975,
+      "inputYuan": 0.1479555,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.5-flash-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.54648,
+      "inputYuan": 0.33264,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.5-flash-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "480p",
+      "condition": "无参考视频",
+      "yuan": 26.68,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-flash-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "480p",
+      "condition": "有参考视频",
+      "yuan": 16.24,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-flash-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "720p",
+      "condition": "无参考视频",
+      "yuan": 26.68,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-flash-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "720p",
+      "condition": "有参考视频",
+      "yuan": 16.24,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.36988875,
+      "inputYuan": 0.22193325,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.8316,
+      "inputYuan": 0.49896,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 2.05821,
+      "inputYuan": 1.22958,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g",
+      "category": "video",
+      "unit": "second",
+      "quality": "4K",
+      "condition": "",
+      "yuan": 3.31452,
+      "inputYuan": 2.03148,
+      "channels": [
+        "seedance-g"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "480p",
+      "condition": "无参考视频",
+      "yuan": 40.6,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "480p",
+      "condition": "有参考视频",
+      "yuan": 24.36,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "720p",
+      "condition": "无参考视频",
+      "yuan": 40.6,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "720p",
+      "condition": "有参考视频",
+      "yuan": 24.36,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "1080p",
+      "condition": "无参考视频",
+      "yuan": 44.66,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "1080p",
+      "condition": "有参考视频",
+      "yuan": 26.68,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "4K",
+      "condition": "无参考视频",
+      "yuan": 17.98,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "seedance-2.5-g-token",
+      "category": "video",
+      "unit": "million_tokens",
+      "quality": "4K",
+      "condition": "有参考视频",
+      "yuan": 11.02,
+      "channels": [
+        "public:seedance-g-token"
+      ]
+    },
+    {
+      "model": "wan-3.0",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0-k",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.12,
+      "inputYuan": 0.12,
+      "inputRounding": "ceil",
+      "warning": "参考视频费有差异，公开公式为 ¥0.12/秒，模型说明为 ¥0.065/秒，请向服务商确认。",
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0-k",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.24,
+      "inputYuan": 0.24,
+      "inputRounding": "ceil",
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0-k",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.42,
+      "inputYuan": 0.42,
+      "inputRounding": "ceil",
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0-prime",
+      "category": "video",
+      "unit": "second",
+      "quality": "480p",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0-prime",
+      "category": "video",
+      "unit": "second",
+      "quality": "720p",
+      "condition": "",
+      "yuan": 0.31,
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "wan-3.0-prime",
+      "category": "video",
+      "unit": "second",
+      "quality": "1080p",
+      "condition": "",
+      "yuan": 0.63,
+      "channels": [
+        "simplengat"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1mp / 1:1",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1mp / 3:4",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1mp / 4:3",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1mp / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1mp / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "4mp / 1:1",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "4mp / 3:4",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "4mp / 4:3",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "4mp / 9:16",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "fibo-1.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "4mp / 16:9",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 1:1",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 3:4",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 4:3",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 9:16",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 16:9",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 1:1",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 3:4",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 4:3",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 9:16",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 16:9",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 1:1",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 3:4",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 4:3",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 9:16",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-klein",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 16:9",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 1:1",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 9:16",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "0.6 / 16:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 1:1",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 9:16",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "1 / 16:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 1:1",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 3:4",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 4:3",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 9:16",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "2 / 16:9",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "4 / 1:1",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "4 / 3:4",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "4 / 4:3",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "4 / 9:16",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-2-max",
+      "category": "image",
+      "unit": "image",
+      "quality": "4 / 16:9",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 1.62,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 1.62,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 1.62,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 1.62,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 1.62,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "768 / 1:1",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "768 / 3:4",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "768 / 4:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "768 / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "flux-3-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "768 / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gen-4-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gen-4-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gen-4-image",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 2:3",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:2",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:5",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 5:4",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 2:3",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:2",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:5",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 5:4",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 2:3",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:2",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:5",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 5:4",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.82,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 2:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:2",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:5",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 5:4",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 2:3",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:2",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:5",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 5:4",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.38,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 2:3",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:2",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:5",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 5:4",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 2:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:2",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:5",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 5:4",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 2:3",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:2",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:5",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 5:4",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.38,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 2:3",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:2",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:5",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 5:4",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.5-sunburst-zz1",
+      "category": "image",
+      "unit": "image",
+      "quality": "默认规格",
+      "condition": "",
+      "yuan": 0.15,
+      "note": "单次 1 张，不支持参考图。支持 1024×1024、1536×1024、1024×1536。",
+      "channels": [
+        "ai-dispatch-zz1"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 2:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:2",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:5",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 5:4",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 2:3",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:2",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:5",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 5:4",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.38,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 2:3",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:2",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:5",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 5:4",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-flare",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 2:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:2",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:5",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 5:4",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 2:3",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:2",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.2,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:5",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 5:4",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.38,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 2:3",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:2",
+      "condition": "",
+      "yuan": 0.26,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.28,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:5",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 5:4",
+      "condition": "",
+      "yuan": 0.3,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "gpt-image-2.6-sunburst-zz1",
+      "category": "image",
+      "unit": "image",
+      "quality": "默认规格",
+      "condition": "",
+      "yuan": 0.15,
+      "note": "单次 1 张，不支持参考图。支持 1024×1024、1536×1024、1024×1536。",
+      "channels": [
+        "ai-dispatch-zz1"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "grok-imagine-quality",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-4.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-4.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-4.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-4.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-4.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-4.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / auto",
+      "condition": "",
+      "yuan": 0.5,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.34,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:4",
+      "condition": "",
+      "yuan": 0.34,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:3",
+      "condition": "",
+      "yuan": 0.34,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.34,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "ideogram-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.34,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "krea-image-3",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "krea-image-3",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "krea-image-3",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "krea-image-3",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "krea-image-3",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "muse-image-1.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "muse-image-1.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:4",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "muse-image-1.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:3",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "muse-image-1.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "muse-image-1.0",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:4",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:3",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 21:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / auto",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 2:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:2",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:5",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 5:4",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / auto",
+      "condition": "",
+      "yuan": 0.14,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 2:3",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:2",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:5",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 5:4",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / auto",
+      "condition": "",
+      "yuan": 0.22,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 2:3",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:2",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:5",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 5:4",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / auto",
+      "condition": "",
+      "yuan": 0.32,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 1:1",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 2:3",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 3:2",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 3:4",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 4:3",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 4:5",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 5:4",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / 21:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2",
+      "category": "image",
+      "unit": "image",
+      "quality": "512 / auto",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 2:3",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:2",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:3",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:5",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 5:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 21:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2-lite",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / auto",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:8",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 2:3",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:2",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:1",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:5",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 5:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 8:1",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / auto",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:4",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:8",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 2:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:2",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:1",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:5",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 5:4",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 8:1",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / auto",
+      "condition": "",
+      "yuan": 0.12,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:4",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:8",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 2:3",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:2",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:1",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:5",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 5:4",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 8:1",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-2.1",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / auto",
+      "condition": "",
+      "yuan": 0.24,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 21:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / auto",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 21:9",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / auto",
+      "condition": "",
+      "yuan": 0.4,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 1:1",
+      "condition": "",
+      "yuan": 0.8,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 3:4",
+      "condition": "",
+      "yuan": 0.8,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 4:3",
+      "condition": "",
+      "yuan": 0.8,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 9:16",
+      "condition": "",
+      "yuan": 0.8,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 16:9",
+      "condition": "",
+      "yuan": 0.8,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / 21:9",
+      "condition": "",
+      "yuan": 0.8,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "nano-banana-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "4k / auto",
+      "condition": "",
+      "yuan": 0.8,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.06,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.06,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.06,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.06,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "p-image-ideogram",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.06,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:4",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:3",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.02,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 1:1",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 3:4",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 4:3",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 9:16",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "recraft-v4.1-vector",
+      "category": "image",
+      "unit": "image",
+      "quality": "default / 16:9",
+      "condition": "",
+      "yuan": 0.16,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "3k / 1:1",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "3k / 3:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "3k / 4:3",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "3k / 9:16",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5",
+      "category": "image",
+      "unit": "image",
+      "quality": "3k / 16:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-flash",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.1,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.18,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.18,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.18,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.18,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5-pro",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.18,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1.5k / 1:1",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1.5k / 3:4",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1.5k / 4:3",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1.5k / 9:16",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1.5k / 16:9",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 1:1",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 3:4",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 4:3",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 9:16",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "1k / 16:9",
+      "condition": "",
+      "yuan": 0.04,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 1:1",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 3:4",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 4:3",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 9:16",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    },
+    {
+      "model": "seedream-5.5",
+      "category": "image",
+      "unit": "image",
+      "quality": "2k / 16:9",
+      "condition": "",
+      "yuan": 0.08,
+      "channels": [
+        "hooksai-images"
+      ]
+    }
+  ],
+  "unpriced": [
+    {
+      "model": "doubao-seedance-2-0-260128",
+      "channel": "doubao",
+      "mode": "ratio"
+    },
+    {
+      "model": "doubao-seedance-2-0-fast-260128",
+      "channel": "doubao",
+      "mode": "ratio"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "channel": "doubao",
+      "mode": "ratio"
+    },
+    {
+      "model": "kling-4.0",
+      "channel": "kling",
+      "mode": "ratio"
+    }
+  ]
+}

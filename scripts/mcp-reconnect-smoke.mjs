@@ -43,6 +43,10 @@ async function startStudio(label) {
         const [project]=archivedProjects.splice(index,1);value={id:project.id,name:project.name};projects.push(value);
       } else if (url.pathname === '/api/studio/canvas/create') {
         value = {id:`canvas-${label}`,name:input.name,projectId:input.projectId,nodes:[{id:'script-node',position:{x:0,y:0},data:{kind:'textInput',label:'剧本',prompt:'',versions:[]}},{id:'video-node',position:{x:350,y:0},data:{kind:'videoGenerate',label:'视频',prompt:'',model:'wan3_0_prime',resolution:'1080p',aspectRatio:'16:9',duration:5,versions:[]}}],edges:[],revision:1};canvases.push(value);
+      } else if (url.pathname === '/api/studio/drama') {
+        const board=canvases.find(c=>c.id===input.canvasId&&c.projectId===input.projectId);
+        if(!board||board.revision!==input.expectedRevision){response.writeHead(409).end();return;}
+        board.drama={episode:input.episode};board.revision++;value=board;
       } else if (url.pathname === '/api/studio/canvas') {
         value = {...input,revision:input.revision+1};
         const index=canvases.findIndex(canvas=>canvas.id===input.id);if(index<0){response.writeHead(404).end();return;}canvases[index]=value;
@@ -59,6 +63,10 @@ async function startStudio(label) {
       }
     }
     if (url.pathname === '/api/studio/state') value = {projects,archivedProjects,canvases:canvases.filter(canvas=>!url.searchParams.has('projectId')||canvas.projectId===url.searchParams.get('projectId')),assets:assets.filter(asset=>!url.searchParams.has('projectId')||asset.origin.projectId===url.searchParams.get('projectId')),tasks};
+    if (request.method==='GET'&&url.pathname==='/api/studio/drama'){
+      const projectId=url.searchParams.get('projectId'),canvasId=url.searchParams.get('canvasId');
+      value={projectId,episodes:canvases.filter(c=>c.projectId===projectId&&(!canvasId||c.id===canvasId)).map(c=>({canvasId:c.id,revision:c.revision,episode:c.drama?.episode}))};
+    }
     if (!value) { response.writeHead(404).end();return; }
     response.writeHead(200, {'content-type':'application/json'});
     response.end(JSON.stringify(value));
@@ -83,6 +91,7 @@ function request(id, method, params) {
 }
 
 const expectedTools=[
+  'get_drama_board','update_drama_board',
   'append_canvas_continuation','extract_video_last_frame','list_projects','create_project','archive_project','restore_project',
   'create_canvas','clone_canvas_to_project','list_assets','list_shared_assets','import_local_asset','update_asset_catalog',
   'promote_asset_to_shared','reference_shared_asset','update_canvas_node','add_canvas_node','connect_canvas_nodes',
@@ -107,6 +116,11 @@ function assertToolCatalog(response,label) {
     if(JSON.stringify(value.required||[])!==JSON.stringify(required))throw new Error(`${label} ${name} required fields changed: ${JSON.stringify(value.required||[])}`);
     return value;
   };
+  schema('get_drama_board',['projectId']);
+  const drama=schema('update_drama_board',['projectId','canvasId','expectedRevision']);
+  if(drama.properties?.expectedRevision?.type!=='integer'||drama.properties?.shots?.items?.required?.[0]!=='shotId'||
+      drama.properties?.bindings?.items?.required?.join(',')!=='nodeIds,assetId,sha256'||'confirmCost' in drama.properties)
+    throw new Error(`${label} invalid drama schema`);
   schema('append_canvas_continuation',['canvasId','sourceNodeId']);
   schema('extract_video_last_frame',['projectId','assetId']);
   const resume=schema('resume_provider_task',['taskId']);
@@ -174,6 +188,11 @@ try {
   const projectCanvases = await request(7,'tools/call',{name:'list_canvases',arguments:{projectId}});
   if (JSON.parse(projectCanvases.result?.content?.[0]?.text ?? '{}').canvases?.length !== 1) throw new Error('MCP project filter failed');
   const canvasId=`canvas-before-restart`;
+  const updatedBoard=await request(29,'tools/call',{name:'update_drama_board',arguments:{projectId,canvasId,expectedRevision:1,episode:{episodeId:'E001'}}});
+  const receipt=JSON.parse(updatedBoard.result?.content?.[0]?.text??'{}');
+  if(receipt.revision!==2||receipt.requestSubmitted!==false||receipt.nodes)throw new Error('MCP board write receipt failed');
+  const boardRead=await request(30,'tools/call',{name:'get_drama_board',arguments:{projectId,canvasId}});
+  if(JSON.parse(boardRead.result?.content?.[0]?.text??'{}').episodes?.[0]?.episode?.episodeId!=='E001')throw new Error('MCP board read failed');
   const continued=await request(24,'tools/call',{name:'append_canvas_continuation',arguments:{canvasId,sourceNodeId:'video-node'}});
   const continuation=JSON.parse(continued.result?.content?.[0]?.text ?? '{}');
   if(continued.result?.isError||continuation.requestSubmitted!==false||!continuation.frameNodeId||!continuation.nextNodeId)throw new Error('MCP continuation construction failed');
@@ -202,7 +221,11 @@ try {
   const document=JSON.parse(result.result?.content?.[0]?.text ?? '{}');
   if (!document.nodes?.some(node=>node.id==='script-node'&&node.prompt.includes('完整剧本'))||!document.edges?.some(edge=>edge.target===shotId&&edge.targetHandle==='first_frame')) throw new Error('MCP canvas changes not persisted');
   const prices=await request(14,'tools/call',{name:'get_public_prices',arguments:{}});
-  if (JSON.parse(prices.result?.content?.[0]?.text ?? '{}').prices?.length!==11) throw new Error('MCP public price table unavailable');
+  const page=JSON.parse(prices.result?.content?.[0]?.text ?? '{}');
+  if (page.currency!=='CNY'||page.total!==550||page.models?.length!==60||page.nextOffset!==50) throw new Error('MCP public price table unavailable');
+  const filtered=await request(9014,'tools/call',{name:'get_public_prices',arguments:{model:'wan-3.0'}});
+  const wan=JSON.parse(filtered.result?.content?.[0]?.text ?? '{}');
+  if(wan.total!==3||!wan.prices.some(p=>p.quality==='720p'&&p.yuanPerSecond===0.2&&p.unit==='second')) throw new Error('MCP price filter failed');
   const listed=await request(15,'tools/call',{name:'list_assets',arguments:{projectId}});
   if (JSON.parse(listed.result?.content?.[0]?.text ?? '{}').assets?.[0]?.id!==assetId) throw new Error('MCP project asset listing failed');
   const projectList=await request(16,'tools/call',{name:'list_projects',arguments:{}});
@@ -229,6 +252,8 @@ try {
   const reconnectedTools=await request(28,'tools/list');
   const secondCatalog=assertToolCatalog(reconnectedTools,'reconnected');
   if(JSON.stringify(secondCatalog)!==JSON.stringify(firstCatalog))throw new Error('MCP tool catalog changed after desktop reconnect');
+  const boardAfterRestart=await request(31,'tools/call',{name:'get_drama_board',arguments:{projectId,canvasId}});
+  if(JSON.parse(boardAfterRestart.result?.content?.[0]?.text??'{}').episodes?.length!==0)throw new Error('MCP retained stale drama state');
 
   console.log(`MCP full smoke passed: ${expectedTools.length} exact tools and critical schemas verified before and after reconnect; legacy operations invoked against an isolated service; desktop session changed without restarting MCP.`);
 } finally {
